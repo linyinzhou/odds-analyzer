@@ -1,0 +1,1071 @@
+{
+  "results": [
+    {
+      "request_id": "daily:2026-12-06-genoa-cfc-torino-fc",
+      "home_team": "Genoa CFC",
+      "away_team": "Torino FC",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 107,
+              "position": 11,
+              "played_games": 13,
+              "won": 5,
+              "draw": 1,
+              "lost": 7,
+              "goals_for": 13,
+              "goals_against": 20,
+              "goal_difference": -7,
+              "points": 16,
+              "form": [
+                "L",
+                "W",
+                "L",
+                "W",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 586,
+              "position": 13,
+              "played_games": 13,
+              "won": 4,
+              "draw": 2,
+              "lost": 7,
+              "goals_for": 16,
+              "goals_against": 20,
+              "goal_difference": -4,
+              "points": 14,
+              "form": [
+                "L",
+                "L",
+                "D",
+                "L",
+                "L"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Genoa CFC：排名第 11，13 场 5胜1平7负，进13失20，净胜-7，16分；近5场（新→旧）L-W-L-W-W",
+              "away": "Torino FC：排名第 13，13 场 4胜2平7负，进16失20，净胜-4，14分；近5场（新→旧）L-L-D-L-L"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-28 Inter 4-0 Genoa; 2026-11-22 Sassuolo 0-2 Genoa; 2026-11-08 Genoa 1-2 Milan; 2026-11-01 Lecce 1-2 Genoa; 2026-10-28 Genoa 2-0 Juventus",
+              "away": "2026-11-28 Torino 1-2 Lazio; 2026-11-21 Napoli 1-0 Torino; 2026-11-07 Torino 1-1 Lecce; 2026-11-01 Frosinone 2-0 Torino; 2026-10-27 Torino 1-3 Como"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 2.08,
+            "draw": 2.85,
+            "away": 3.25
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 4.62,
+            "draw": 3.55,
+            "away": 1.56
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/italy/serie-a/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-06-genoa-cfc-torino-fc",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:29:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-06-ca-osasuna-elche-cf",
+      "home_team": "CA Osasuna",
+      "away_team": "Elche CF",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 79,
+              "position": 14,
+              "played_games": 14,
+              "won": 4,
+              "draw": 4,
+              "lost": 6,
+              "goals_for": 14,
+              "goals_against": 24,
+              "goal_difference": -10,
+              "points": 16,
+              "form": [
+                "D",
+                "W",
+                "D",
+                "L",
+                "L"
+              ]
+            },
+            "away": {
+              "team_id": 285,
+              "position": 19,
+              "played_games": 14,
+              "won": 2,
+              "draw": 5,
+              "lost": 7,
+              "goals_for": 17,
+              "goals_against": 24,
+              "goal_difference": -7,
+              "points": 11,
+              "form": [
+                "L",
+                "D",
+                "L",
+                "L",
+                "W"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "CA Osasuna：排名第 14，14 场 4胜4平6负，进14失24，净胜-10，16分；近5场（新→旧）D-W-D-L-L",
+              "away": "Elche CF：排名第 19，14 场 2胜5平7负，进17失24，净胜-7，11分；近5场（新→旧）L-D-L-L-W"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-29 Valencia 1-1 Osasuna; 2026-11-22 Osasuna 1-0 Malaga; 2026-11-07 Osasuna 1-1 Athletic Bilbao; 2026-11-02 Deportivo La Coruna 2-1 Osasuna; 2026-10-26 Sevilla 2-0 Osasuna",
+              "away": "2026-11-28 Elche 2-3 Atletico Madrid; 2026-11-23 Levante 1-1 Elche; 2026-11-08 Elche 0-2 Real Betis; 2026-11-01 Elche 0-1 Valencia; 2026-10-24 Rayo Vallecano 0-3 Elche"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 1.83,
+            "draw": 2.92,
+            "away": 4.0
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 3.9,
+            "draw": 3.24,
+            "away": 1.74
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/spain/primera-division/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-06-ca-osasuna-elche-cf",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:29:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-06-newcastle-united-fc-sunderland-afc",
+      "home_team": "Newcastle United FC",
+      "away_team": "Sunderland AFC",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 67,
+              "position": 11,
+              "played_games": 13,
+              "won": 5,
+              "draw": 4,
+              "lost": 4,
+              "goals_for": 18,
+              "goals_against": 19,
+              "goal_difference": -1,
+              "points": 19,
+              "form": [
+                "W",
+                "W",
+                "D",
+                "D",
+                "L"
+              ]
+            },
+            "away": {
+              "team_id": 71,
+              "position": 19,
+              "played_games": 13,
+              "won": 2,
+              "draw": 3,
+              "lost": 8,
+              "goals_for": 9,
+              "goals_against": 21,
+              "goal_difference": -12,
+              "points": 9,
+              "form": [
+                "L",
+                "L",
+                "D",
+                "W",
+                "L"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Newcastle United FC：排名第 11，13 场 5胜4平4负，进18失19，净胜-1，19分；近5场（新→旧）W-W-D-D-L",
+              "away": "Sunderland AFC：排名第 19，13 场 2胜3平8负，进9失21，净胜-12，9分；近5场（新→旧）L-L-D-W-L"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-12-02 Newcastle 2-1 Manchester United; 2026-11-29 Brighton 0-1 Newcastle; 2026-11-21 Newcastle 2-2 Arsenal; 2026-11-07 Fulham 1-1 Newcastle; 2026-11-02 Newcastle 0-1 Everton",
+              "away": "2026-12-02 Liverpool 2-1 Sunderland; 2026-11-29 Sunderland 0-2 Tottenham; 2026-11-21 Aston Villa 0-0 Sunderland; 2026-11-08 Sunderland 1-0 Chelsea; 2026-10-31 Coventry 3-1 Sunderland"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 1.55,
+            "draw": 3.5,
+            "away": 4.8
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 2.91,
+            "draw": 3.25,
+            "away": 2.05
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/england/premier-league/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-06-newcastle-united-fc-sunderland-afc",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:29:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-06-ss-lazio-atalanta-bc",
+      "home_team": "SS Lazio",
+      "away_team": "Atalanta BC",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 110,
+              "position": 1,
+              "played_games": 13,
+              "won": 11,
+              "draw": 2,
+              "lost": 0,
+              "goals_for": 30,
+              "goals_against": 10,
+              "goal_difference": 20,
+              "points": 35,
+              "form": [
+                "W",
+                "W",
+                "D",
+                "W",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 102,
+              "position": 10,
+              "played_games": 13,
+              "won": 5,
+              "draw": 3,
+              "lost": 5,
+              "goals_for": 23,
+              "goals_against": 25,
+              "goal_difference": -2,
+              "points": 18,
+              "form": [
+                "W",
+                "D",
+                "W",
+                "L",
+                "D"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "SS Lazio：排名第 1，13 场 11胜2平0负，进30失10，净胜+20，35分；近5场（新→旧）W-W-D-W-W",
+              "away": "Atalanta BC：排名第 10，13 场 5胜3平5负，进23失25，净胜-2，18分；近5场（新→旧）W-D-W-L-D"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-28 Torino 1-2 Lazio; 2026-11-21 Lazio 3-0 Lecce; 2026-11-08 Napoli 1-1 Lazio; 2026-11-01 Lazio 2-1 Cagliari; 2026-10-27 Sassuolo 2-6 Lazio",
+              "away": "2026-11-30 Lecce 1-2 Atalanta; 2026-11-22 Atalanta 4-4 Inter; 2026-11-08 Monza 0-1 Atalanta; 2026-11-02 Atalanta 0-3 Parma; 2026-10-29 Fiorentina 2-2 Atalanta"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 1.65,
+            "draw": 3.85,
+            "away": 3.65
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 3.1,
+            "draw": 3.45,
+            "away": 1.9
+          },
+          "single_handicap": false
+        },
+        "european_odds": {
+          "home": 1.92,
+          "draw": 3.8,
+          "away": 3.9
+        },
+        "asian_handicap": {
+          "provider": "LMEX recorded Asian bookmaker (secondary)",
+          "handicap": -0.5,
+          "home_odds": 1.91,
+          "away_odds": 1.98
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/italy/serie-a/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-06-ss-lazio-atalanta-bc",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:29:00+08:00"
+          }
+        ],
+        "european_odds": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/lazio-vs-atalanta-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ],
+        "asian_handicap": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/lazio-vs-atalanta-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-06-everton-fc-fulham-fc",
+      "home_team": "Everton FC",
+      "away_team": "Fulham FC",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 62,
+              "position": 13,
+              "played_games": 13,
+              "won": 4,
+              "draw": 5,
+              "lost": 4,
+              "goals_for": 14,
+              "goals_against": 17,
+              "goal_difference": -3,
+              "points": 17,
+              "form": [
+                "L",
+                "D",
+                "L",
+                "W",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 63,
+              "position": 16,
+              "played_games": 13,
+              "won": 2,
+              "draw": 6,
+              "lost": 5,
+              "goals_for": 13,
+              "goals_against": 16,
+              "goal_difference": -3,
+              "points": 12,
+              "form": [
+                "D",
+                "L",
+                "D",
+                "D",
+                "D"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Everton FC：排名第 13，13 场 4胜5平4负，进14失17，净胜-3，17分；近5场（新→旧）L-D-L-W-W",
+              "away": "Fulham FC：排名第 16，13 场 2胜6平5负，进13失16，净胜-3，12分；近5场（新→旧）D-L-D-D-D"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-12-02 Aston Villa 2-1 Everton; 2026-11-29 Everton 1-1 Liverpool; 2026-11-23 Brentford 4-0 Everton; 2026-11-06 Everton 3-1 Coventry; 2026-11-02 Newcastle 0-1 Everton",
+              "away": "2026-12-03 Tottenham 1-1 Fulham; 2026-11-29 Fulham 1-2 Bournemouth; 2026-11-21 Manchester City 1-1 Fulham; 2026-11-07 Fulham 1-1 Newcastle; 2026-10-31 Aston Villa 1-1 Fulham"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 2.05,
+            "draw": 2.95,
+            "away": 3.2
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 4.8,
+            "draw": 3.6,
+            "away": 1.53
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/england/premier-league/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-06-everton-fc-fulham-fc",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:29:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-06-athletic-club-real-madrid-cf",
+      "home_team": "Athletic Club",
+      "away_team": "Real Madrid CF",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 77,
+              "position": 9,
+              "played_games": 13,
+              "won": 5,
+              "draw": 4,
+              "lost": 4,
+              "goals_for": 19,
+              "goals_against": 15,
+              "goal_difference": 4,
+              "points": 19,
+              "form": [
+                "W",
+                "L",
+                "D",
+                "W",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 86,
+              "position": 2,
+              "played_games": 15,
+              "won": 12,
+              "draw": 0,
+              "lost": 3,
+              "goals_for": 38,
+              "goals_against": 13,
+              "goal_difference": 25,
+              "points": 36,
+              "form": [
+                "W",
+                "L",
+                "W",
+                "W",
+                "W"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Athletic Club：排名第 9，13 场 5胜4平4负，进19失15，净胜+4，19分；近5场（新→旧）W-L-D-W-W",
+              "away": "Real Madrid CF：排名第 2，15 场 12胜0平3负，进38失13，净胜+25，36分；近5场（新→旧）W-L-W-W-W"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-28 Malaga 3-4 Athletic Bilbao; 2026-11-20 Athletic Bilbao 0-1 Espanyol; 2026-11-07 Osasuna 1-1 Athletic Bilbao; 2026-11-01 Athletic Bilbao 2-1 Real Sociedad; 2026-10-25 Athletic Bilbao 4-0 Getafe",
+              "away": "2026-12-02 Real Sociedad 0-4 Real Madrid; 2026-11-28 Real Madrid 1-2 Deportivo Alaves; 2026-11-21 Real Madrid 2-1 Celta Vigo; 2026-11-07 Valencia 0-3 Real Madrid; 2026-11-01 Racing Santander 0-3 Real Madrid"
+            }
+          ]
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/spain/primera-division/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": "No verifiable Sporttery quote for this fixture"
+    },
+    {
+      "request_id": "daily:2026-12-07-tottenham-hotspur-fc-arsenal-fc",
+      "home_team": "Tottenham Hotspur FC",
+      "away_team": "Arsenal FC",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 73,
+              "position": 10,
+              "played_games": 13,
+              "won": 5,
+              "draw": 4,
+              "lost": 4,
+              "goals_for": 15,
+              "goals_against": 12,
+              "goal_difference": 3,
+              "points": 19,
+              "form": [
+                "D",
+                "W",
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 57,
+              "position": 1,
+              "played_games": 13,
+              "won": 9,
+              "draw": 3,
+              "lost": 1,
+              "goals_for": 20,
+              "goals_against": 10,
+              "goal_difference": 10,
+              "points": 30,
+              "form": [
+                "D",
+                "D",
+                "D",
+                "W",
+                "W"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Tottenham Hotspur FC：排名第 10，13 场 5胜4平4负，进15失12，净胜+3，19分；近5场（新→旧）D-W-W-L-W",
+              "away": "Arsenal FC：排名第 1，13 场 9胜3平1负，进20失10，净胜+10，30分；近5场（新→旧）D-D-D-W-W"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-12-03 Tottenham 1-1 Fulham; 2026-11-29 Sunderland 0-2 Tottenham; 2026-11-21 Tottenham 2-0 Ipswich; 2026-11-07 Leeds 1-0 Tottenham; 2026-10-31 Tottenham 2-0 Crystal Palace",
+              "away": "2026-12-02 Brentford 1-1 Arsenal; 2026-11-29 Arsenal 2-2 Manchester City; 2026-11-21 Newcastle 2-2 Arsenal; 2026-11-07 Arsenal 1-0 Hull City; 2026-11-01 Liverpool 0-1 Arsenal"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 3.85,
+            "draw": 3.28,
+            "away": 1.74
+          },
+          "handicap": 1,
+          "handicap_odds": {
+            "home": 1.83,
+            "draw": 3.32,
+            "away": 3.43
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/england/premier-league/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-07-tottenham-hotspur-fc-arsenal-fc",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:30:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-07-juventus-fc-udinese-calcio",
+      "home_team": "Juventus FC",
+      "away_team": "Udinese Calcio",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 109,
+              "position": 8,
+              "played_games": 13,
+              "won": 6,
+              "draw": 3,
+              "lost": 4,
+              "goals_for": 19,
+              "goals_against": 15,
+              "goal_difference": 4,
+              "points": 21,
+              "form": [
+                "L",
+                "W",
+                "D",
+                "W",
+                "L"
+              ]
+            },
+            "away": {
+              "team_id": 115,
+              "position": 17,
+              "played_games": 13,
+              "won": 2,
+              "draw": 3,
+              "lost": 8,
+              "goals_for": 14,
+              "goals_against": 26,
+              "goal_difference": -12,
+              "points": 9,
+              "form": [
+                "W",
+                "D",
+                "L",
+                "L",
+                "D"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Juventus FC：排名第 8，13 场 6胜3平4负，进19失15，净胜+4，21分；近5场（新→旧）L-W-D-W-L",
+              "away": "Udinese Calcio：排名第 17，13 场 2胜3平8负，进14失26，净胜-12，9分；近5场（新→旧）W-D-L-L-D"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-29 Como 3-0 Juventus; 2026-11-22 Juventus 4-0 Venezia; 2026-11-08 Fiorentina 2-2 Juventus; 2026-11-01 Juventus 2-0 Napoli; 2026-10-28 Genoa 2-0 Juventus",
+              "away": "2026-11-29 Udinese 1-0 Fiorentina; 2026-11-22 Bologna 1-1 Udinese; 2026-11-06 Venezia 2-1 Udinese; 2026-10-31 Udinese 2-5 Roma; 2026-10-28 Parma 0-0 Udinese"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 1.3,
+            "draw": 4.45,
+            "away": 6.9
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 2.04,
+            "draw": 3.5,
+            "away": 2.75
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/italy/serie-a/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-07-juventus-fc-udinese-calcio",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:30:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-07-getafe-cf-valencia-cf",
+      "home_team": "Getafe CF",
+      "away_team": "Valencia CF",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 82,
+              "position": 17,
+              "played_games": 14,
+              "won": 3,
+              "draw": 4,
+              "lost": 7,
+              "goals_for": 8,
+              "goals_against": 21,
+              "goal_difference": -13,
+              "points": 13,
+              "form": [
+                "D",
+                "L",
+                "L",
+                "W",
+                "L"
+              ]
+            },
+            "away": {
+              "team_id": 95,
+              "position": 16,
+              "played_games": 14,
+              "won": 3,
+              "draw": 4,
+              "lost": 7,
+              "goals_for": 10,
+              "goals_against": 21,
+              "goal_difference": -11,
+              "points": 13,
+              "form": [
+                "D",
+                "W",
+                "L",
+                "W",
+                "L"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Getafe CF：排名第 17，14 场 3胜4平7负，进8失21，净胜-13，13分；近5场（新→旧）D-L-L-W-L",
+              "away": "Valencia CF：排名第 16，14 场 3胜4平7负，进10失21，净胜-11，13分；近5场（新→旧）D-W-L-W-L"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-30 Espanyol 0-0 Getafe; 2026-11-22 Getafe 0-3 Atletico Madrid; 2026-11-08 Villarreal 2-0 Getafe; 2026-11-01 Getafe 3-1 Sevilla; 2026-10-25 Athletic Bilbao 4-0 Getafe",
+              "away": "2026-11-29 Valencia 1-1 Osasuna; 2026-11-21 Rayo Vallecano 0-1 Valencia; 2026-11-07 Valencia 0-3 Real Madrid; 2026-11-01 Elche 0-1 Valencia; 2026-10-24 Valencia 1-2 Villarreal"
+            }
+          ]
+        },
+        "european_odds": {
+          "home": 2.66,
+          "draw": 2.9,
+          "away": 3.1
+        },
+        "asian_handicap": {
+          "provider": "LMEX recorded Asian bookmaker (secondary)",
+          "handicap": 0,
+          "home_odds": 1.84,
+          "away_odds": 2.05
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/spain/primera-division/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "european_odds": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/getafe-vs-valencia-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ],
+        "asian_handicap": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/getafe-vs-valencia-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ]
+      },
+      "unresolved_reason": "No verifiable Sporttery quote for this fixture"
+    },
+    {
+      "request_id": "daily:2026-12-07-ac-milan-parma-calcio-1913",
+      "home_team": "AC Milan",
+      "away_team": "Parma Calcio 1913",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 98,
+              "position": 4,
+              "played_games": 13,
+              "won": 9,
+              "draw": 3,
+              "lost": 1,
+              "goals_for": 29,
+              "goals_against": 14,
+              "goal_difference": 15,
+              "points": 30,
+              "form": [
+                "W",
+                "W",
+                "W",
+                "W",
+                "L"
+              ]
+            },
+            "away": {
+              "team_id": 112,
+              "position": 19,
+              "played_games": 13,
+              "won": 2,
+              "draw": 2,
+              "lost": 9,
+              "goals_for": 10,
+              "goals_against": 25,
+              "goal_difference": -15,
+              "points": 8,
+              "form": [
+                "L",
+                "L",
+                "L",
+                "W",
+                "D"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "AC Milan：排名第 4，13 场 9胜3平1负，进29失14，净胜+15，30分；近5场（新→旧）W-W-W-W-L",
+              "away": "Parma Calcio 1913：排名第 19，13 场 2胜2平9负，进10失25，净胜-15，8分；近5场（新→旧）L-L-L-W-D"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-11-30 Cagliari 0-1 Milan; 2026-11-22 Milan 5-1 Frosinone; 2026-11-08 Genoa 1-2 Milan; 2026-10-31 Milan 3-1 Inter; 2026-10-28 Milan 2-4 Bologna",
+              "away": "2026-11-28 Frosinone 3-0 Parma; 2026-11-21 Parma 1-5 Roma; 2026-11-07 Parma 1-2 Bologna; 2026-11-02 Atalanta 0-3 Parma; 2026-10-28 Parma 0-0 Udinese"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {},
+          "handicap": -2,
+          "handicap_odds": {
+            "home": 2.52,
+            "draw": 3.7,
+            "away": 2.12
+          },
+          "single_handicap": false
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/italy/serie-a/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-07-ac-milan-parma-calcio-1913",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:30:00+08:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    },
+    {
+      "request_id": "daily:2026-12-07-club-atl-tico-de-madrid-real-betis-balompi",
+      "home_team": "Club Atlético de Madrid",
+      "away_team": "Real Betis Balompié",
+      "queried_at": "2026-12-06T16:36:54+08:00",
+      "fields": {
+        "fundamentals": {
+          "fundamental_context": {
+            "home": {
+              "team_id": 78,
+              "position": 3,
+              "played_games": 15,
+              "won": 11,
+              "draw": 1,
+              "lost": 3,
+              "goals_for": 30,
+              "goals_against": 14,
+              "goal_difference": 16,
+              "points": 34,
+              "form": [
+                "L",
+                "W",
+                "W",
+                "L",
+                "W"
+              ]
+            },
+            "away": {
+              "team_id": 90,
+              "position": 4,
+              "played_games": 14,
+              "won": 8,
+              "draw": 3,
+              "lost": 3,
+              "goals_for": 21,
+              "goals_against": 17,
+              "goal_difference": 4,
+              "points": 27,
+              "form": [
+                "L",
+                "D",
+                "W",
+                "W",
+                "D"
+              ]
+            }
+          },
+          "fundamentals": [
+            {
+              "home": "Club Atlético de Madrid：排名第 3，15 场 11胜1平3负，进30失14，净胜+16，34分；近5场（新→旧）L-W-W-L-W",
+              "away": "Real Betis Balompié：排名第 4，14 场 8胜3平3负，进21失17，净胜+4，27分；近5场（新→旧）L-D-W-W-D"
+            },
+            {
+              "label": "近5场联赛赛果（新→旧）",
+              "home": "2026-12-02 Barcelona 2-1 Atletico Madrid; 2026-11-28 Elche 2-3 Atletico Madrid; 2026-11-22 Getafe 0-3 Atletico Madrid; 2026-11-08 Atletico Madrid 1-2 Barcelona; 2026-10-31 Levante 0-2 Atletico Madrid",
+              "away": "2026-11-28 Real Betis 0-1 Rayo Vallecano; 2026-11-21 Sevilla 1-1 Real Betis; 2026-11-08 Elche 0-2 Real Betis; 2026-10-31 Real Betis 2-1 Malaga; 2026-10-25 Celta Vigo 0-0 Real Betis"
+            }
+          ]
+        },
+        "sporttery": {
+          "standard": {
+            "home": 1.36,
+            "draw": 4.3,
+            "away": 5.85
+          },
+          "handicap": -1,
+          "handicap_odds": {
+            "home": 2.25,
+            "draw": 3.25,
+            "away": 2.58
+          },
+          "single_handicap": false
+        },
+        "european_odds": {
+          "home": 1.5,
+          "draw": 4.5,
+          "away": 6.5
+        },
+        "asian_handicap": {
+          "provider": "LMEX recorded Asian bookmaker (secondary)",
+          "handicap": -1.25,
+          "home_odds": 2.07,
+          "away_odds": 1.82
+        }
+      },
+      "sources": {
+        "fundamentals": [
+          {
+            "name": "TipsterArea recent league results",
+            "url": "https://tipsterarea.com/leagues/spain/primera-division/all",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:36:54+08:00"
+          }
+        ],
+        "sporttery": [
+          {
+            "name": "User Sporttery screenshot",
+            "url": "https://linyinzhou.github.io/odds-analyzer/data/sources/sporttery-2026-12-06.json#2026-12-07-club-atl-tico-de-madrid-real-betis-balompi",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T16:30:00+08:00"
+          }
+        ],
+        "european_odds": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/atletico-vs-real-betis-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ],
+        "asian_handicap": [
+          {
+            "name": "LMEX recorded pre-match odds (16:23 Beijing time)",
+            "url": "https://lmex.com/en/atletico-vs-real-betis-6-december-2026/",
+            "tier": "secondary",
+            "queried_at": "2026-12-06T08:23:00+00:00"
+          }
+        ]
+      },
+      "unresolved_reason": ""
+    }
+  ]
+}
