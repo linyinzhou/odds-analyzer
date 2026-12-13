@@ -44,7 +44,7 @@ def _recent(table, team, target):
                                  home=home, away=away, score=score.replace(" ", ""))
     result = []
     following = target
-    for day in sorted(games, reverse=True)[:5]:
+    for day in sorted(games, reverse=True):
         result.append({**games[day], "gap_days": (following - day).days})
         following = day
     return result
@@ -57,13 +57,38 @@ def _parse_page(page, kickoff, teams, key):
     if tuple(key(_text(name)) for name, _ in sections) != teams:
         return None
     target = date.fromisoformat(kickoff[:10])
-    schedule = {side: _recent(table, _text(name), target)
-            for side, (name, table) in zip(("home", "away"), sections)}
-    for side in ("home", "away"):
+    schedule = {}
+    for side, (name, table) in zip(("home", "away"), sections):
+        games = _recent(table, _text(name), target)
+        schedule[side] = games[:5]
         schedule[side + "_week_count"] = sum(
-            date.fromisoformat(g["date"]) >= target - timedelta(days=7) for g in schedule[side]
+            date.fromisoformat(g["date"]) >= target - timedelta(days=7) for g in games
         )
+        if games:
+            schedule[side + "_pressure"] = _pressure(games, target)
     return schedule
+
+
+LEVELS = ("low", "normal", "elevated", "high")
+LEVELS_ZH = dict(zip(LEVELS, ("低", "正常", "较高", "高")))
+
+
+def _pressure(games, target):
+    """Use completed fixtures only. The upcoming match affects recovery, not cumulative load."""
+    rest = max(0, games[0]["gap_days"] - 1)
+    result = {"rest_days": rest, "recovery": LEVELS[sum(rest < n for n in (3, 4, 6))]}
+    start = target - timedelta(days=14)
+    dates = [date.fromisoformat(g["date"]) for g in games]
+    if dates[-1] > start:
+        return result  # Insufficient history to verify the entire window.
+    days = [day for day in dates if day >= start]
+    count = len(days)
+    short = [(a - b).days <= 3 for a, b in zip(days, days[1:])]
+    consecutive = any(a and b for a, b in zip(short, short[1:]))
+    level = sum(count >= n for n in (2, 4, 5))
+    result.update(matches_14d=count, consecutive_short=consecutive,
+                  cumulative=LEVELS[min(3, level + int(consecutive))])
+    return result
 
 
 def attach_schedules(matches, normalize, load=_load):
@@ -129,6 +154,16 @@ def schedule_text(schedule, english=False):
         )
         count = schedule[side + "_week_count"]
         summary += f", {count} in prior 7 days" if english else f"，赛前7天内 {count} 场"
+        if pressure := schedule.get(side + "_pressure"):
+            recovery = pressure["recovery"]
+            total = pressure.get("matches_14d")
+            load = pressure.get("cumulative")
+            if english:
+                summary += f", recovery pressure {recovery}"
+                summary += f", {total} in prior 14 days, cumulative pressure {load}" if load else ", 14-day history incomplete"
+            else:
+                summary += f"，即时恢复压力{LEVELS_ZH[recovery]}"
+                summary += f"，近14天比赛 {total} 场，累积赛程压力{LEVELS_ZH[load]}" if load else "，近14天记录不足"
         details = "; ".join(f"{g['date']} {g['competition']} {g['home']} {g['score']} {g['away']}" for g in games)
         lines.append(f"{summary} | {details}")
     heading = "Recent competitive matches (UTC dates, home first)" if english else "近5场正式比赛（UTC日期，主队在前，按日期差计）"

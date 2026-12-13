@@ -1,4 +1,4 @@
-const APP_VERSION = "20261213-rest-days";
+const APP_VERSION = "20261213-pressure";
 const CHECKER_STORAGE_KEY = "odds-analyzer-checker-v1";
 
 const state = {
@@ -234,6 +234,32 @@ function renderRecentSchedule(match) {
     "Europa Conference League Group": "欧协联", "Coppa Italy": "意大利杯",
     "Copa del Rey": "国王杯", "EFL Cup": "英联杯", "FA Cup": "足总杯",
   };
+  const levels = new Map([["low", "🔵 低"], ["normal", "🟢 正常"], ["elevated", "🟠 较高"], ["high", "🔴 高"]]);
+  const sides = ["home", "away"];
+  const comparison = [
+    ["近14天比赛", p => Number.isInteger(p.matches_14d) ? p.matches_14d + " 场" : "记录不足"],
+    ["完整休息日", p => p.rest_days + " 天"],
+    ["即时恢复压力", p => levels.get(p.recovery)],
+    ["累积赛程压力", p => levels.get(p.cumulative) ?? "记录不足"],
+  ].map(([label, format]) => {
+    const cells = sides.map(side => {
+      const pressure = schedule[side + "_pressure"];
+      return `<td>${pressure ? escape(format(pressure)) : "—"}</td>`;
+    });
+    return `<tr><th scope="row">${label}</th>${cells.join("")}</tr>`;
+  });
+  const pressureTable = sides.some(side => schedule[side + "_pressure"]) ? `
+    <h4>赛程压力对比</h4>
+    <table class="compare-table pressure-table">
+      <thead><tr><th scope="col">指标</th>${sides.map(side => `<th scope="col">${escape(match[side + "_team"])}</th>`).join("")}</tr></thead>
+      <tbody>${comparison.join("")}</tbody>
+    </table>
+    <details class="pressure-rules">
+      <summary>查看分级规则</summary>
+      <p>即时恢复压力按完整休息日计算。0–2 天为高，3 天较高，4–5 天正常，6 天及以上低。</p>
+      <p>累积赛程压力按本场前 14 天的正式比赛计算，不含本场。0–1 场为低，2–3 场正常，4 场较高，5 场及以上高。期间连续两次间隔均不超过 3 天，上调一级，最高为高。</p>
+      <p>仅反映赛程安排，未计入球员出场时间、轮换或旅行。</p>
+    </details>` : "";
   const panels = ["home", "away"].map(side => {
     const games = schedule[side] ?? [];
     const title = escape(match[side + "_team"]);
@@ -248,7 +274,7 @@ function renderRecentSchedule(match) {
       <strong>${title}</strong>
       <div class="schedule-summary">
         <span>距本场 <b>${gap} 天</b></span>
-        <span>完整休息日 <b>${Math.max(0, gap - 1)} 天</b></span>
+        ${pressureTable ? "" : `<span>完整休息日 <b>${Math.max(0, gap - 1)} 天</b></span>`}
         <span>赛前 7 天内 <b>${Number(schedule[side + '_week_count'])} 场</b></span>
       </div>
       <table><thead><tr><th>日期</th><th>主队 · 比分 · 客队</th></tr></thead>
@@ -258,6 +284,7 @@ function renderRecentSchedule(match) {
   const link = /^https:\/\/tipsterarea\.com\/match\/[\w-]+$/.test(schedule.source)
     ? `<a href="${schedule.source}" target="_blank" rel="noopener noreferrer">TipsterArea</a>` : "";
   return `<section class="recent-schedule">
+    ${pressureTable}
     <h4>近 5 场正式比赛</h4>
     <div class="schedule-grid">${panels.join("")}</div>
     <p class="muted">${link} · 按 UTC 日期统计。完整休息日只计算上场与本场之间的无比赛日，不含两个比赛日，未扣除旅行和训练时间。</p>

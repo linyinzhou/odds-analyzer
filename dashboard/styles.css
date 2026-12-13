@@ -748,3 +748,14 @@ h4 {
 .schedule-grid strong { white-space: normal; }
 .schedule-grid td strong { white-space: nowrap; color: var(--accent); }
 .recent-schedule a { color: var(--watch); }
+
+.pressure-table :is(th, td) {
+  padding: 8px 5px;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+
+.pressure-table tr > :first-child { width: 92px; }
+.pressure-table tr > :not(:first-child) { text-align: center; }
+.pressure-rules { margin: 8px 0 18px; font-size: 13px; color: var(--muted); }
+.pressure-rules summary { cursor: pointer; color: var(--watch); }
