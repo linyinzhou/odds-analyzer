@@ -122,7 +122,11 @@ def schedule_text(schedule, english=False):
         if not games:
             continue
         gap = games[0]["gap_days"]
-        summary = f"{label} · {gap} days since last match" if english else f"{label} · 距上场 {gap} 天"
+        rest = max(0, gap - 1)
+        summary = (
+            f"{label} · {gap} days since last match, {rest} full rest days"
+            if english else f"{label} · 距本场 {gap} 天，完整休息日 {rest} 天"
+        )
         count = schedule[side + "_week_count"]
         summary += f", {count} in prior 7 days" if english else f"，赛前7天内 {count} 场"
         details = "; ".join(f"{g['date']} {g['competition']} {g['home']} {g['score']} {g['away']}" for g in games)

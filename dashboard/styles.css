@@ -717,9 +717,15 @@ h4 {
 }
 
 .schedule-summary {
-  color: var(--accent);
-  margin: 5px 0 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: var(--muted);
+  margin: 8px 0 12px;
 }
+
+.schedule-summary span { white-space: nowrap; }
+.schedule-summary b { color: var(--accent); }
 
 .schedule-grid table {
   width: 100%;
@@ -739,7 +745,6 @@ h4 {
 }
 
 .schedule-grid tr > :first-child { width: 60px; }
-.schedule-grid tr > :last-child { width: 52px; text-align: right; }
 .schedule-grid strong { white-space: normal; }
 .schedule-grid td strong { white-space: nowrap; color: var(--accent); }
 .recent-schedule a { color: var(--watch); }

@@ -30,7 +30,10 @@ class RecentScheduleTests(unittest.TestCase):
         self.assertEqual(schedule["away_week_count"], 2)
         self.assertEqual([g["gap_days"] for g in schedule["home"]], [5, 2, 1, 1, 2])
         self.assertIn("Cup X 0-2 Roma", schedule_text(schedule))
-        self.assertIn("5 days since last match", schedule_text(schedule, english=True))
+        self.assertIn("距本场 5 天，完整休息日 4 天", schedule_text(schedule))
+        self.assertIn("5 days since last match, 4 full rest days", schedule_text(schedule, english=True))
+        schedule["home"][0]["gap_days"] = 1
+        self.assertIn("距本场 1 天，完整休息日 0 天", schedule_text(schedule))
 
     def test_ambiguous_or_unavailable(self):
         def offline(path):

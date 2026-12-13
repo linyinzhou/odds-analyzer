@@ -1,4 +1,4 @@
-const APP_VERSION = "20261213-schedule";
+const APP_VERSION = "20261213-rest-days";
 const CHECKER_STORAGE_KEY = "odds-analyzer-checker-v1";
 
 const state = {
@@ -238,16 +238,20 @@ function renderRecentSchedule(match) {
     const games = schedule[side] ?? [];
     const title = escape(match[side + "_team"]);
     if (!games.length) return `<div>${title} · 暂无可核实赛程</div>`;
+    const gap = Number(games[0].gap_days);
     const rows = games.map(game => `
       <tr>
         <td>${escape(game.date.slice(5))}<br>${escape(competitions[game.competition] ?? game.competition)}</td>
         <td>${escape(game.home)} <strong>${escape(game.score)}</strong> ${escape(game.away)}</td>
-        <td>${Number(game.gap_days)} 天</td>
       </tr>`).join("");
     return `<div>
       <strong>${title}</strong>
-      <div class="schedule-summary">距上场 ${Number(games[0].gap_days)} 天 · 赛前 7 天内 ${Number(schedule[side + '_week_count'])} 场</div>
-      <table><thead><tr><th>日期</th><th>主队 · 比分 · 客队</th><th>至下场</th></tr></thead>
+      <div class="schedule-summary">
+        <span>距本场 <b>${gap} 天</b></span>
+        <span>完整休息日 <b>${Math.max(0, gap - 1)} 天</b></span>
+        <span>赛前 7 天内 <b>${Number(schedule[side + '_week_count'])} 场</b></span>
+      </div>
+      <table><thead><tr><th>日期</th><th>主队 · 比分 · 客队</th></tr></thead>
       <tbody>${rows}</tbody></table>
     </div>`;
   });
@@ -256,7 +260,7 @@ function renderRecentSchedule(match) {
   return `<section class="recent-schedule">
     <h4>近 5 场正式比赛</h4>
     <div class="schedule-grid">${panels.join("")}</div>
-    <p class="muted">${link} · 按 UTC 比赛日期从新到旧排列，首行间隔算至本场。日期差不等于实际休息时长。仅统计已核实场次。</p>
+    <p class="muted">${link} · 按 UTC 日期统计。完整休息日只计算上场与本场之间的无比赛日，不含两个比赛日，未扣除旅行和训练时间。</p>
   </section>`;
 }
 
