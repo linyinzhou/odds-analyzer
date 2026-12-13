@@ -17,6 +17,7 @@ from odds_analyzer.jobs.refresh_evening_slate import (
     _normalize_team,
 )
 from odds_analyzer.slate_analysis import analyze_slate_match
+from odds_analyzer.sources.recent_schedule import attach_schedules
 
 
 ALLOWED_FIELDS = {"fundamentals", "european_odds", "asian_handicap", "sporttery"}
@@ -36,12 +37,18 @@ REVIEW_KEYS = {
 }
 
 
-def apply_fallback_results(payload_path: Path, results_path: Path) -> dict[str, Any]:
+def apply_fallback_results(payload_path: Path, results_path: Path, *, retry_schedules: bool = False) -> dict[str, Any]:
     payload = json.loads(payload_path.read_text(encoding="utf-8"))
     result_payload = json.loads(results_path.read_text(encoding="utf-8"))
     results = result_payload.get("results")
     if not isinstance(results, list):
         raise ValueError("Fallback results file must contain a results list")
+
+    if retry_schedules:
+        requested = [_find_match(payload, _find_request(payload, result))[0] for result in results]
+        missing = [match for match in requested if not match.get("recent_schedule")]
+        if missing:
+            attach_schedules(missing, _normalize_team)
 
     applied = 0
     resolved = 0

@@ -72,6 +72,21 @@ class RecentScheduleTests(unittest.TestCase):
         self.assertEqual(pressure(2, 5, 10, 14, 19)["cumulative"], "elevated")
         self.assertNotIn("cumulative", pressure(4, 8))
 
+    def test_manual_kickoff_and_saved_pressure(self):
+        from odds_analyzer.jobs.refresh_evening_slate import _attach_bilingual_reports
+
+        del self.match["football_data_snapshot"]
+        self.match["kickoff_time"] = "2026-12-14 03:45"
+        attach_schedules([self.match], str.lower, self.load)
+        schedule = self.match["recent_schedule"]
+        schedule["home_pressure"].update(matches_14d=3, cumulative="normal")
+        for game, gap in zip(schedule["home"], [5, 4, 5, 4, 4]):
+            game["gap_days"] = gap
+        report = _attach_bilingual_reports([self.match])[0]
+        self.assertEqual(report["recent_schedule"]["home_pressure"]["cumulative"], "elevated")
+        self.assertIn("累积赛程压力较高", report["report_zh"])
+        self.assertEqual(schedule["home_pressure"]["cumulative"], "normal")
+
     def test_ambiguous_or_unavailable(self):
         def offline(path):
             raise TimeoutError()

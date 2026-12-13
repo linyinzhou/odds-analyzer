@@ -18,7 +18,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    payload = apply_fallback_results(Path(args.payload), Path(args.results))
+    payload = apply_fallback_results(Path(args.payload), Path(args.results), retry_schedules=True)
     summary = payload["last_fallback_import"]
     print(
         "Applied fallback results: "

@@ -25,6 +25,7 @@ from odds_analyzer.jobs.refresh_evening_slate import (
     _sporttery_lottery_payload,
 )
 from odds_analyzer.slate_analysis import analyze_slate_match
+from odds_analyzer.sources.recent_schedule import attach_schedules
 from odds_analyzer.sources import (
     FootballDataSnapshot,
     LEAGUE_SPORT_KEYS,
@@ -131,6 +132,7 @@ def refresh_adhoc_match(
         "odds_sport_key": odds_sport_key,
     }
     match = analyze_slate_match(match)
+    attach_schedules([match], _normalize_team)
     match = _attach_bilingual_reports([match])[0]
     freeze_predictions(existing, [match], batch_date=match_date, mismatch_only=True)
 

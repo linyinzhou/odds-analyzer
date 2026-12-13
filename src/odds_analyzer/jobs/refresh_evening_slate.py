@@ -12,7 +12,7 @@ from pathlib import Path
 from odds_analyzer.dashboard_payload import merge_dashboard_payload
 from odds_analyzer.fallback_queue import build_fallback_requests
 from odds_analyzer.slate_analysis import analyze_slate_matches
-from odds_analyzer.sources.recent_schedule import attach_schedules, schedule_text
+from odds_analyzer.sources.recent_schedule import attach_schedules, refresh_pressure, schedule_text
 from odds_analyzer.sources import (
     ApiFootballMatchNews,
     ApiFootballNewsBatch,
@@ -943,6 +943,7 @@ def _attach_bilingual_reports(matches: list[dict]) -> list[dict]:
             copied["report_zh"] += " 原分析未推荐竞彩让球双选，不另选组合计算配比。"
             copied["report_en"] += " No Sporttery handicap pair was predicted; no alternative pair is generated for staking."
         if schedule := copied.get("recent_schedule"):
+            refresh_pressure(schedule)
             copied["report_zh"] += schedule_text(schedule)
             copied["report_en"] += schedule_text(schedule, english=True)
         reports.append(copied)

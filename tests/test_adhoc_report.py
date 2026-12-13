@@ -144,6 +144,7 @@ class AdhocReportTest(unittest.TestCase):
                     "odds_analyzer.jobs.refresh_adhoc_match.fetch_polymarket_events_for_date",
                     return_value=[],
                 ),
+                patch("odds_analyzer.jobs.refresh_adhoc_match.attach_schedules") as schedules,
             ):
                 first = refresh_adhoc_match(
                     payload_path,
@@ -162,6 +163,7 @@ class AdhocReportTest(unittest.TestCase):
                     odds_sport_key="soccer_netherlands_eredivisie",
                 )
 
+        self.assertEqual(schedules.call_count, 2)
         self.assertEqual(len(first["adhoc_history"]), 1)
         self.assertEqual(len(second["adhoc_history"]), 1)
         report = second["adhoc_history"][0]

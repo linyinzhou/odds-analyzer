@@ -85,14 +85,28 @@ def _pressure(games, target):
     recent = [target, *dates[:5]]
     gaps = [(later - earlier).days for later, earlier in zip(recent, recent[1:])]
 
+    result.update(_cumulative(gaps, count))
+    return result
+
+
+def _cumulative(gaps, count):
     def has_run(length, limit):
         return any(max(gaps[i:i + length]) <= limit for i in range(len(gaps) - length + 1))
 
     run_level = 3 if has_run(3, 4) else 2 if has_run(4, 5) else 0
     count_level = sum(count >= n for n in (2, 4, 5))
-    result.update(matches_14d=count, consecutive_short=bool(run_level),
-                  cumulative=LEVELS[max(count_level, run_level)])
-    return result
+    return dict(matches_14d=count, consecutive_short=bool(run_level),
+                cumulative=LEVELS[max(count_level, run_level)])
+
+
+def refresh_pressure(schedule):
+    """Re-evaluate saved pre-match evidence without fetching later results."""
+    for side in ("home", "away"):
+        games = schedule.get(side, [])
+        pressure = schedule.get(side + "_pressure") or {}
+        count = pressure.get("matches_14d")
+        if games and isinstance(count, int):
+            pressure.update(_cumulative([g["gap_days"] for g in games[:5]], count))
 
 
 def attach_schedules(matches, normalize, load=_load):
@@ -103,10 +117,12 @@ def attach_schedules(matches, normalize, load=_load):
     days = {}
     for match in matches:
         utc = (match.get("football_data_snapshot") or {}).get("utc_date")
-        if not utc:
-            continue
         try:
-            kickoff = datetime.fromisoformat(utc.replace("Z", "+00:00")).astimezone(timezone.utc)
+            if utc:
+                kickoff = datetime.fromisoformat(utc.replace("Z", "+00:00")).astimezone(timezone.utc)
+            else:
+                local = datetime.strptime(str(match.get("kickoff_time")), "%Y-%m-%d %H:%M")
+                kickoff = local.replace(tzinfo=timezone(timedelta(hours=8))).astimezone(timezone.utc)
         except ValueError:
             continue
         teams = (key(match["home_team"]), key(match["away_team"]))
