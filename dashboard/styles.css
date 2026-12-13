@@ -707,3 +707,39 @@ h4 {
 .staking-plan th, .staking-plan td { padding: 6px; text-align: left; border-bottom: 1px solid var(--line); }
 
 .parlay-table { max-height: 480px; overflow: auto; }
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 365px), 1fr));
+  gap: 16px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.schedule-summary {
+  color: var(--accent);
+  margin: 5px 0 10px;
+}
+
+.schedule-grid table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.schedule-grid :is(th, td) {
+  padding: 7px 4px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.schedule-grid th {
+  color: var(--muted);
+  background: var(--panel-soft);
+}
+
+.schedule-grid tr > :first-child { width: 60px; }
+.schedule-grid tr > :last-child { width: 52px; text-align: right; }
+.schedule-grid strong { white-space: normal; }
+.schedule-grid td strong { white-space: nowrap; color: var(--accent); }
+.recent-schedule a { color: var(--watch); }

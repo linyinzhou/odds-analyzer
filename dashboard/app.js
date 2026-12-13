@@ -1,4 +1,4 @@
-const APP_VERSION = "20261027-mismatch-only";
+const APP_VERSION = "20261213-schedule";
 const CHECKER_STORAGE_KEY = "odds-analyzer-checker-v1";
 
 const state = {
@@ -208,6 +208,7 @@ function renderMatchReport(match) {
           <h4>基本面</h4>
           <p>${formatFundamentalEvidence(match)}</p>
         </section>
+        ${renderRecentSchedule(match)}
         ${renderMarkets(match)}
 
 
@@ -221,6 +222,42 @@ function renderMatchReport(match) {
       </div>
     </details>
   `;
+}
+
+function renderRecentSchedule(match) {
+  const schedule = match.recent_schedule;
+  if (!schedule) return "";
+  const escape = value => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  const competitions = {
+    "Serie A": "意甲", "Premier League": "英超", "Primera Division": "西甲",
+    "Champions League Group": "欧冠", "Europa League Group": "欧联",
+    "Europa Conference League Group": "欧协联", "Coppa Italy": "意大利杯",
+    "Copa del Rey": "国王杯", "EFL Cup": "英联杯", "FA Cup": "足总杯",
+  };
+  const panels = ["home", "away"].map(side => {
+    const games = schedule[side] ?? [];
+    const title = escape(match[side + "_team"]);
+    if (!games.length) return `<div>${title} · 暂无可核实赛程</div>`;
+    const rows = games.map(game => `
+      <tr>
+        <td>${escape(game.date.slice(5))}<br>${escape(competitions[game.competition] ?? game.competition)}</td>
+        <td>${escape(game.home)} <strong>${escape(game.score)}</strong> ${escape(game.away)}</td>
+        <td>${Number(game.gap_days)} 天</td>
+      </tr>`).join("");
+    return `<div>
+      <strong>${title}</strong>
+      <div class="schedule-summary">距上场 ${Number(games[0].gap_days)} 天 · 赛前 7 天内 ${Number(schedule[side + '_week_count'])} 场</div>
+      <table><thead><tr><th>日期</th><th>主队 · 比分 · 客队</th><th>至下场</th></tr></thead>
+      <tbody>${rows}</tbody></table>
+    </div>`;
+  });
+  const link = /^https:\/\/tipsterarea\.com\/match\/[\w-]+$/.test(schedule.source)
+    ? `<a href="${schedule.source}" target="_blank" rel="noopener noreferrer">TipsterArea</a>` : "";
+  return `<section class="recent-schedule">
+    <h4>近 5 场正式比赛</h4>
+    <div class="schedule-grid">${panels.join("")}</div>
+    <p class="muted">${link} · 按 UTC 比赛日期从新到旧排列，首行间隔算至本场。日期差不等于实际休息时长。仅统计已核实场次。</p>
+  </section>`;
 }
 
 function renderSideBySide(match) {

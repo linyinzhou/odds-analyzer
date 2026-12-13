@@ -12,6 +12,7 @@ from pathlib import Path
 from odds_analyzer.dashboard_payload import merge_dashboard_payload
 from odds_analyzer.fallback_queue import build_fallback_requests
 from odds_analyzer.slate_analysis import analyze_slate_matches
+from odds_analyzer.sources.recent_schedule import attach_schedules, schedule_text
 from odds_analyzer.sources import (
     ApiFootballMatchNews,
     ApiFootballNewsBatch,
@@ -941,6 +942,9 @@ def _attach_bilingual_reports(matches: list[dict]) -> list[dict]:
         elif not references and not plan:
             copied["report_zh"] += " 原分析未推荐竞彩让球双选，不另选组合计算配比。"
             copied["report_en"] += " No Sporttery handicap pair was predicted; no alternative pair is generated for staking."
+        if schedule := copied.get("recent_schedule"):
+            copied["report_zh"] += schedule_text(schedule)
+            copied["report_en"] += schedule_text(schedule, english=True)
         reports.append(copied)
     return reports
 
@@ -1169,6 +1173,7 @@ def build_evening_slate_batch(
     api_football_news: list[ApiFootballMatchNews] | None = None,
     team_news_source: str = "not requested",
     analysis_competitions: tuple[str, ...] = ALLOWED_ANALYSIS_COMPETITIONS,
+    include_schedules: bool = False,
 ) -> dict:
     current_by_id = {
         match.get("id"): match for match in existing_payload.get("current_matches", [])
@@ -1222,6 +1227,8 @@ def build_evening_slate_batch(
         match for match in current_matches if _match_competition_code(match) in analysis_competitions
     ]
     current_matches = analyze_slate_matches(current_matches)
+    if include_schedules:
+        attach_schedules(current_matches, _normalize_team)
     current_matches = _attach_bilingual_reports(current_matches)
     source_status = {
         "football_data_source": football_data_source,
@@ -1294,7 +1301,7 @@ def _checker_candidates(matches: list[dict], slate_date: str) -> list[dict]:
     return candidates
 
 
-def refresh_evening_slate(path: Path, slate_date: str) -> dict:
+def refresh_evening_slate(path: Path, slate_date: str, *, include_schedules: bool = False) -> dict:
     existing_payload = _load_payload(path)
     is_scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
     if is_scheduled and (existing_payload.get("manual_override") or {}).get("slate_date") == slate_date:
@@ -1408,6 +1415,7 @@ def refresh_evening_slate(path: Path, slate_date: str) -> dict:
         api_football_news=api_football_news,
         team_news_source=team_news_source,
         analysis_competitions=analysis_competitions,
+        include_schedules=include_schedules,
     )
     merged_payload = merge_dashboard_payload(existing_payload, batch_payload)
     if not is_scheduled:
@@ -1477,7 +1485,7 @@ def main() -> None:
     slate_date = args.date.strip() or _today_beijing()
     date.fromisoformat(slate_date)
     payload_path = Path(args.payload)
-    payload = refresh_evening_slate(payload_path, slate_date)
+    payload = refresh_evening_slate(payload_path, slate_date, include_schedules=True)
     print(
         f"Refreshed {len(payload.get('current_matches', []))} matches "
         f"for {slate_date} into {payload_path}"
