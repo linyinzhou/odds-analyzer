@@ -1,4 +1,4 @@
-const APP_VERSION = "20261213-pressure";
+const APP_VERSION = "20261213-pressure-v2";
 const CHECKER_STORAGE_KEY = "odds-analyzer-checker-v1";
 
 const state = {
@@ -257,7 +257,9 @@ function renderRecentSchedule(match) {
     <details class="pressure-rules">
       <summary>查看分级规则</summary>
       <p>即时恢复压力按完整休息日计算。0–2 天为高，3 天较高，4–5 天正常，6 天及以上低。</p>
-      <p>累积赛程压力按本场前 14 天的正式比赛计算，不含本场。0–1 场为低，2–3 场正常，4 场较高，5 场及以上高。期间连续两次间隔均不超过 3 天，上调一级，最高为高。</p>
+      <p>累积赛程压力取场次和连续作战两项中的较高等级。</p>
+      <p>本场前 14 天内的正式比赛不含本场。0–1 场为低，2–3 场正常，4 场较高，5 场及以上高。</p>
+      <p>从最近 5 场正式比赛算到本场，连续 4 次间隔均不超过 5 天为较高，连续 3 次间隔均不超过 4 天为高。</p>
       <p>仅反映赛程安排，未计入球员出场时间、轮换或旅行。</p>
     </details>` : "";
   const panels = ["home", "away"].map(side => {

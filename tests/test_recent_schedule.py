@@ -62,7 +62,14 @@ class RecentScheduleTests(unittest.TestCase):
         self.assertEqual(pressure(7, 15)["recovery"], "low")
         self.assertEqual(pressure(15)["cumulative"], "low")
         self.assertEqual(pressure(3, 6, 12, 15)["cumulative"], "normal")
-        self.assertEqual(pressure(3, 6, 9, 15)["cumulative"], "elevated")
+        self.assertEqual(pressure(3, 6, 9, 15)["cumulative"], "high")
+        self.assertEqual(pressure(7, 15, 22, 35, 42)["cumulative"], "low")  # Lazio
+        self.assertEqual(pressure(5, 9, 14, 18, 22)["cumulative"], "elevated")  # Roma
+        self.assertEqual(pressure(5, 10, 15, 20)["cumulative"], "elevated")
+        self.assertEqual(pressure(5, 10, 16, 21, 26)["cumulative"], "normal")
+        self.assertEqual(pressure(4, 8, 12, 18)["cumulative"], "high")
+        self.assertEqual(pressure(6, 10, 14, 18)["cumulative"], "high")
+        self.assertEqual(pressure(2, 5, 10, 14, 19)["cumulative"], "elevated")
         self.assertNotIn("cumulative", pressure(4, 8))
 
     def test_ambiguous_or_unavailable(self):

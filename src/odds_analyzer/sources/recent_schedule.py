@@ -74,20 +74,24 @@ LEVELS_ZH = dict(zip(LEVELS, ("低", "正常", "较高", "高")))
 
 
 def _pressure(games, target):
-    """Use completed fixtures only. The upcoming match affects recovery, not cumulative load."""
+    """Count prior fixtures only, but include the gap to kickoff in recent runs."""
     rest = max(0, games[0]["gap_days"] - 1)
     result = {"rest_days": rest, "recovery": LEVELS[sum(rest < n for n in (3, 4, 6))]}
     start = target - timedelta(days=14)
     dates = [date.fromisoformat(g["date"]) for g in games]
     if dates[-1] > start:
         return result  # Insufficient history to verify the entire window.
-    days = [day for day in dates if day >= start]
-    count = len(days)
-    short = [(a - b).days <= 3 for a, b in zip(days, days[1:])]
-    consecutive = any(a and b for a, b in zip(short, short[1:]))
-    level = sum(count >= n for n in (2, 4, 5))
-    result.update(matches_14d=count, consecutive_short=consecutive,
-                  cumulative=LEVELS[min(3, level + int(consecutive))])
+    count = sum(day >= start for day in dates)
+    recent = [target, *dates[:5]]
+    gaps = [(later - earlier).days for later, earlier in zip(recent, recent[1:])]
+
+    def has_run(length, limit):
+        return any(max(gaps[i:i + length]) <= limit for i in range(len(gaps) - length + 1))
+
+    run_level = 3 if has_run(3, 4) else 2 if has_run(4, 5) else 0
+    count_level = sum(count >= n for n in (2, 4, 5))
+    result.update(matches_14d=count, consecutive_short=bool(run_level),
+                  cumulative=LEVELS[max(count_level, run_level)])
     return result
 
 
