@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "trigger": "schedule",
+  "run_type": "result-review",
+  "run_id": "53248136862",
+  "run_attempt": "1",
+  "commit": "3bac150",
+  "branch": "main",
+  "actor": "linyinzhou",
+  "updated_at": "2027-01-02T04:27:41.400401Z",
+  "note": "",
+  "analysis_competitions": "PL,PD,SA"
+}
