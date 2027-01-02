@@ -1,0 +1,295 @@
+{
+  "matches": [
+    {
+      "match_id": "2027-01-02-torino-fc-venezia-fc",
+      "kickoff": "2027-01-02 22:00",
+      "home_team": "Torino FC",
+      "away_team": "Venezia FC",
+      "screenshot": 627,
+      "match_number": "Saturday005",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.97,
+        "draw": 3.1,
+        "away": 3.23
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 4.55,
+        "draw": 3.4,
+        "away": 1.6
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-acf-fiorentina-ss-lazio",
+      "kickoff": "2027-01-02 22:00",
+      "home_team": "ACF Fiorentina",
+      "away_team": "SS Lazio",
+      "screenshot": 627,
+      "match_number": "Saturday004",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 3.6,
+        "draw": 3.85,
+        "away": 1.66
+      },
+      "handicap": 1,
+      "handicap_odds": {
+        "home": 1.88,
+        "draw": 3.7,
+        "away": 2.97
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-sunderland-afc-hull-city-afc",
+      "kickoff": "2027-01-02 23:00",
+      "home_team": "Sunderland AFC",
+      "away_team": "Hull City AFC",
+      "screenshot": 626,
+      "match_number": "Saturday008",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.91,
+        "draw": 2.85,
+        "away": 3.78
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 4.18,
+        "draw": 3.4,
+        "away": 1.65
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-nottingham-forest-fc-fulham-fc",
+      "kickoff": "2027-01-02 23:00",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Fulham FC",
+      "screenshot": 625,
+      "match_number": "Saturday010",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.71,
+        "draw": 3.3,
+        "away": 3.97
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 3.48,
+        "draw": 3.3,
+        "away": 1.82
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-brentford-fc-crystal-palace-fc",
+      "kickoff": "2027-01-02 23:00",
+      "home_team": "Brentford FC",
+      "away_team": "Crystal Palace FC",
+      "screenshot": 626,
+      "match_number": "Saturday007",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.38,
+        "draw": 4.25,
+        "away": 5.6
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 2.3,
+        "draw": 3.25,
+        "away": 2.52
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-arsenal-fc-ipswich-town-fc",
+      "kickoff": "2027-01-02 23:00",
+      "home_team": "Arsenal FC",
+      "away_team": "Ipswich Town FC",
+      "screenshot": 627,
+      "match_number": "Saturday006",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "not_on_sale",
+      "standard": {},
+      "handicap": -2,
+      "handicap_odds": {
+        "home": 2.02,
+        "draw": 3.7,
+        "away": 2.68
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-liverpool-fc-coventry-city-fc",
+      "kickoff": "2027-01-02 23:00",
+      "home_team": "Liverpool FC",
+      "away_team": "Coventry City FC",
+      "screenshot": 626,
+      "match_number": "Saturday009",
+      "captured_at": "2027-01-02T21:49:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.12,
+        "draw": 6.6,
+        "away": 10.5
+      },
+      "handicap": -2,
+      "handicap_odds": {
+        "home": 2.25,
+        "draw": 3.85,
+        "away": 2.3
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-02-levante-ud-valencia-cf",
+      "kickoff": "2027-01-02 23:15",
+      "home_team": "Levante UD",
+      "away_team": "Valencia CF",
+      "screenshot": 625,
+      "match_number": "Saturday011",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 2.66,
+        "draw": 2.82,
+        "away": 2.45
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 6.15,
+        "draw": 4.35,
+        "away": 1.34
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-03-as-roma-frosinone-calcio",
+      "kickoff": "2027-01-03 01:00",
+      "home_team": "AS Roma",
+      "away_team": "Frosinone Calcio",
+      "screenshot": 625,
+      "match_number": "Saturday013",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.25,
+        "draw": 5.65,
+        "away": 6.15
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 1.75,
+        "draw": 4.2,
+        "away": 3.03
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-03-real-sociedad-de-f-tbol-ca-osasuna",
+      "kickoff": "2027-01-03 01:30",
+      "home_team": "Real Sociedad de Fútbol",
+      "away_team": "CA Osasuna",
+      "screenshot": 624,
+      "match_number": "Saturday015",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 1.43,
+        "draw": 4.15,
+        "away": 5.05
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 2.48,
+        "draw": 3.2,
+        "away": 2.36
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-03-afc-bournemouth-aston-villa-fc",
+      "kickoff": "2027-01-03 01:30",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Aston Villa FC",
+      "screenshot": 624,
+      "match_number": "Saturday014",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": true,
+      "standard_status": "available",
+      "standard": {
+        "home": 2.08,
+        "draw": 3.4,
+        "away": 2.75
+      },
+      "handicap": -1,
+      "handicap_odds": {
+        "home": 4.05,
+        "draw": 4.0,
+        "away": 1.56
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-03-ac-monza-ac-milan",
+      "kickoff": "2027-01-03 03:45",
+      "home_team": "AC Monza",
+      "away_team": "AC Milan",
+      "screenshot": 624,
+      "match_number": "Saturday016",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "available",
+      "standard": {
+        "home": 4.23,
+        "draw": 3.65,
+        "away": 1.59
+      },
+      "handicap": 1,
+      "handicap_odds": {
+        "home": 1.98,
+        "draw": 3.4,
+        "away": 2.95
+      },
+      "single_handicap": false
+    },
+    {
+      "match_id": "2027-01-03-rcd-espanyol-de-barcelona-fc-barcelona",
+      "kickoff": "2027-01-03 04:00",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "FC Barcelona",
+      "screenshot": 623,
+      "match_number": "Saturday017",
+      "captured_at": "2027-01-02T21:50:00+08:00",
+      "standard_single": false,
+      "standard_status": "not_on_sale",
+      "standard": {},
+      "handicap": 2,
+      "handicap_odds": {
+        "home": 2.57,
+        "draw": 4.0,
+        "away": 2.0
+      },
+      "single_handicap": false
+    }
+  ]
+}
